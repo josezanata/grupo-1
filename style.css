@@ -1,0 +1,11 @@
+:root{
+    --cor-de-fundo: #000000;
+}
+
+body{
+    --cor-de-fundo: #000000;
+}
+
+.button{
+    justify-content: center;
+}
